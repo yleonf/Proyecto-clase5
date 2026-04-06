@@ -1,0 +1,76 @@
+/* estilos Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* trabajar con Flexbox */
+.contenedor {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background:#3ab7d7;
+    padding: 10px;
+    gap: 25px;
+    
+}
+
+
+.saira-nav {
+  font-family: "Saira", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #333;
+    color:white
+}
+.logo{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.nav-links a{
+    display: flex;
+    gap: 20px;
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover{
+    color: #3ab7d7;
+}
+
+.caja{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 2px  8px rgba(190, 22, 22, 0.1);
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contenedor-cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card{
+    flex: 1 1 250px;
+    background: #3498db;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
